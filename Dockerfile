@@ -1,4 +1,4 @@
-FROM ghcr.io/gohugoio/hugo:v0.170.1 AS build
+FROM ghcr.io/gohugoio/hugo:v0.172.3 AS build
 COPY --chown=hugo:hugo . /project
 WORKDIR /project
 RUN hugo --minify --destination /tmp/public
